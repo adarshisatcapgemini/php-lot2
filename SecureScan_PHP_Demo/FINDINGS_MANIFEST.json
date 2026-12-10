@@ -1,0 +1,131 @@
+{
+  "expected_total": 25,
+  "php_files": 20,
+  "cases": [
+    {
+      "file": "01_customer_lookup.php",
+      "expected_findings": [
+        "SQL injection - customer lookup"
+      ]
+    },
+    {
+      "file": "02_employee_search.php",
+      "expected_findings": [
+        "SQL injection - employee search"
+      ]
+    },
+    {
+      "file": "03_order_history.php",
+      "expected_findings": [
+        "SQL injection - order history"
+      ]
+    },
+    {
+      "file": "04_product_filter.php",
+      "expected_findings": [
+        "SQL injection - product filter"
+      ]
+    },
+    {
+      "file": "05_invoice_lookup.php",
+      "expected_findings": [
+        "SQL injection - invoice lookup"
+      ]
+    },
+    {
+      "file": "06_account_login.php",
+      "expected_findings": [
+        "SQL injection - authentication bypass"
+      ]
+    },
+    {
+      "file": "07_profile_update.php",
+      "expected_findings": [
+        "SQL injection - profile update"
+      ]
+    },
+    {
+      "file": "08_ticket_delete.php",
+      "expected_findings": [
+        "SQL injection - ticket deletion"
+      ]
+    },
+    {
+      "file": "09_report_export.php",
+      "expected_findings": [
+        "SQL injection - report export"
+      ]
+    },
+    {
+      "file": "10_department_list.php",
+      "expected_findings": [
+        "SQL injection - PDO query"
+      ]
+    },
+    {
+      "file": "11_admin_ping.php",
+      "expected_findings": [
+        "OS command injection"
+      ]
+    },
+    {
+      "file": "12_backup_tool.php",
+      "expected_findings": [
+        "OS command injection"
+      ]
+    },
+    {
+      "file": "13_welcome.php",
+      "expected_findings": [
+        "Reflected cross-site scripting (XSS)"
+      ]
+    },
+    {
+      "file": "14_feedback.php",
+      "expected_findings": [
+        "Reflected XSS",
+        "SQL injection"
+      ]
+    },
+    {
+      "file": "15_file_viewer.php",
+      "expected_findings": [
+        "Path traversal",
+        "local file inclusion"
+      ]
+    },
+    {
+      "file": "16_download.php",
+      "expected_findings": [
+        "Path traversal"
+      ]
+    },
+    {
+      "file": "17_redirect.php",
+      "expected_findings": [
+        "Open redirect"
+      ]
+    },
+    {
+      "file": "18_password_reset.php",
+      "expected_findings": [
+        "Weak password hashing",
+        "sensitive data logging"
+      ]
+    },
+    {
+      "file": "19_settings.php",
+      "expected_findings": [
+        "Hardcoded secret",
+        "insecure cookie"
+      ]
+    },
+    {
+      "file": "20_upload.php",
+      "expected_findings": [
+        "Unrestricted file upload",
+        "reflected XSS"
+      ]
+    }
+  ]
+}
